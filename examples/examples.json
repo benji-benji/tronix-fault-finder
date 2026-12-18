@@ -1,0 +1,32 @@
+[
+  {
+    "id": "bosch-e07",
+    "photo": "raw/01-bosch-dishwasher-e07.webp",
+    "note": "Call-out. Bosch dishwasher showing E:07 at end of cycle. Customer says dishes have been coming out wet for about a week.",
+    "label": "Bosch dishwasher, E:07"
+  },
+  {
+    "id": "bosch-e18",
+    "photo": "raw/02-bosch-dishwasher-e18.webp",
+    "note": "Call-out. Bosch dishwasher stopped mid-wash with this. Customer says it's the second time this week.",
+    "label": "Bosch dishwasher, E18"
+  },
+  {
+    "id": "beko-drain",
+    "photo": "raw/03-washer-drain-filter.png",
+    "note": "Beko washing machine, won't drain, water left in drum. Took the filter cover off at the bottom front, this is what's behind it.",
+    "label": "Beko washer won't drain"
+  },
+  {
+    "id": "bosch-leak",
+    "photo": "raw/04-dishwasher-side-panel.png",
+    "note": "Bosch dishwasher, customer reports water on the kitchen floor. Side panel off, this is what's behind it.",
+    "label": "Bosch dishwasher leaking"
+  },
+  {
+    "id": "whirlpool-spin",
+    "photo": "raw/05-whirlpool-top-loader.png",
+    "note": "Whirlpool top loader. Finishes the wash but clothes come out soaking. No code on the display.",
+    "label": "Whirlpool won't spin"
+  }
+]

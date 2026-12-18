@@ -1,0 +1,7 @@
+manuals/
+index.sqlite
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+uploads/

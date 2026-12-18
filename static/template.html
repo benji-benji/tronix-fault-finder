@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#01570B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Fault finder">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Fault finder · Ben Bethell</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --red:#CA0000; --green:#5CB85C; --dark:#01570B; --ink:#222; --muted:#767676; --line:#e7e7e7; --soft:#f2f4f2; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html { background:#dfe3df; }
+  body { margin:0 auto; max-width:480px; min-height:100vh; font:15px/1.55 Poppins, system-ui, sans-serif; color:var(--ink); background:var(--soft); box-shadow:0 0 40px rgba(0,0,0,.08); }
+  a { color:var(--red); }
+  header { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); padding:calc(10px + env(safe-area-inset-top)) 16px 10px; display:flex; align-items:center; justify-content:space-between; }
+  header .t { font-weight:600; font-size:17px; line-height:1.2; }
+  header .t small { display:block; font-weight:500; font-size:12px; color:var(--red); }
+  header a { font-size:12px; color:var(--muted); text-decoration:none; border:1px solid var(--line); border-radius:999px; padding:3px 10px; }
+  main { padding:14px 14px calc(110px + env(safe-area-inset-bottom)); }
+  .card { background:#fff; border-radius:14px; padding:14px 16px; margin-bottom:12px; }
+  .intro p { margin:0; color:var(--muted); font-size:14px; }
+  .intro b { color:var(--ink); font-weight:600; }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.07em; color:var(--muted); margin:0 0 8px; font-weight:600; }
+  .photo { width:100%; max-height:340px; object-fit:cover; border-radius:10px; display:block; }
+  .note { font-style:italic; font-size:14px; margin:10px 0 0; }
+  .read { font-size:13px; color:var(--muted); margin:8px 0 0; }
+  .read b { color:var(--ink); font-weight:500; }
+  .summary { font-size:17px; font-weight:600; color:var(--dark); line-height:1.45; margin:0 0 8px; }
+  .conf { display:inline-block; font-size:12px; font-weight:600; border-radius:999px; padding:1px 10px; }
+  .conf.high { background:#e3f4e3; color:var(--dark); } .conf.medium { background:#fff3d6; color:#7a5600; } .conf.low { background:#fde4e4; color:#a10000; }
+  .why { font-size:13px; color:var(--muted); margin:6px 0 0; }
+  .iso { font-size:13.5px; background:#fff6f6; border:1px solid #f3c9c9; border-radius:10px; padding:8px 12px; margin:10px 0 0; }
+  .iso b { color:var(--red); }
+  .step { display:grid; grid-template-columns:30px 1fr; gap:10px; padding:12px 0; border-top:1px solid var(--line); }
+  .step:first-of-type { border-top:0; padding-top:2px; }
+  .num { width:28px; height:28px; border-radius:50%; background:var(--dark); color:#fff; font-weight:600; font-size:14px; display:flex; align-items:center; justify-content:center; }
+  .step p { margin:0; font-size:14.5px; }
+  .look { display:block; font-size:13px; color:var(--muted); margin-top:3px; }
+  .src { display:inline-block; font-size:11px; font-weight:600; color:#fff; background:var(--green); border-radius:4px; padding:0 5px; margin-left:3px; text-decoration:none; vertical-align:1px; }
+  ul { margin:0; padding-left:18px; } li { margin:4px 0; font-size:14px; }
+  details summary { cursor:pointer; font-weight:600; font-size:14px; list-style:none; display:flex; justify-content:space-between; }
+  details summary::after { content:"＋"; color:var(--muted); } details[open] summary::after { content:"−"; }
+  .sources { list-style:none; padding:0; margin-top:10px; } .sources li { margin:0 0 12px; }
+  .sources .t { font-weight:500; }
+  .sources q { display:block; font-size:13px; color:#555; }
+  .ok { color:var(--dark); font-weight:600; font-size:12px; } .bad { color:var(--red); font-weight:600; font-size:12px; }
+  .examples { margin-top:6px; }
+  .examples h2 { padding:0 2px; }
+  .strip { display:flex; gap:10px; overflow-x:auto; scroll-snap-type:x mandatory; scroll-padding:0 14px; padding:2px 2px 8px; margin:0 -14px; padding-left:14px; padding-right:14px; scrollbar-width:none; }
+  .strip::-webkit-scrollbar { display:none; }
+  .ex { flex:0 0 132px; scroll-snap-align:start; border:0; padding:0; background:none; text-align:left; font:inherit; color:inherit; cursor:pointer; }
+  .ex img { display:block; width:132px; height:176px; object-fit:cover; border-radius:14px; border:3px solid #fff; box-shadow:0 2px 6px rgba(0,0,0,.14); }
+  .ex.on img { border-color:var(--green); }
+  .ex span { display:block; font-size:12px; font-weight:500; line-height:1.3; margin-top:6px; }
+  .compose img { width:100%; max-height:260px; object-fit:cover; border-radius:10px; display:block; }
+  textarea { width:100%; min-height:70px; resize:vertical; font:inherit; font-size:16px; border:1px solid var(--line); border-radius:10px; padding:10px 12px; margin-top:10px; }
+  .row { display:flex; gap:8px; margin-top:10px; }
+  .btn { flex:1; display:flex; align-items:center; justify-content:center; gap:8px; border:0; border-radius:12px; padding:14px; font:inherit; font-weight:600; font-size:15.5px; cursor:pointer; text-decoration:none; }
+  .btn.primary { background:var(--green); color:#fff; } .btn.ghost { background:#fff; color:var(--ink); border:1px solid var(--line); flex:0 0 auto; padding:14px 16px; }
+  .btn:disabled { opacity:.55; }
+  .msg { font-size:13.5px; border-radius:10px; padding:10px 12px; margin:10px 0 0; }
+  .msg.off { color:#6d4d00; background:#fff3d6; } .msg.wait { color:var(--dark); background:#e9f5e9; font-weight:500; }
+  .msg:empty { display:none; }
+  .bar { position:fixed; left:50%; transform:translateX(-50%); bottom:0; width:100%; max-width:480px; z-index:6; background:rgba(255,255,255,.96); backdrop-filter:blur(8px); border-top:1px solid var(--line); padding:10px 14px calc(10px + env(safe-area-inset-bottom)); display:flex; gap:8px; }
+  .bar label { margin:0; }
+  .foot { font-size:12px; color:var(--muted); padding:6px 4px 0; }
+  .hide { display:none !important; }
+  @media (min-width: 700px) { body { margin-top:24px; min-height:calc(100vh - 24px); border-radius:22px 22px 0 0; } header { border-radius:22px 22px 0 0; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="t">Fault finder<small>Tronix Repairs</small></div>
+  <a href="../">Demo by Ben Bethell</a>
+</header>
+
+<main>
+  <div class="card intro" id="intro"><p><b>On a call-out?</b> Take a photo of the fault. You get things to try in order, with the manual pages they come from.</p></div>
+
+  <div class="card compose hide" id="compose">
+    <img id="preview" alt="Your photo">
+    <textarea id="note" placeholder="Note (optional): what the customer says, what you've tried"></textarea>
+    <div class="row"><button class="btn ghost" id="cancel">Cancel</button><button class="btn primary" id="go">Find the fault</button></div>
+    <p class="msg" id="msg"></p>
+  </div>
+
+  <div id="result"></div>
+
+  <div class="examples">
+    <h2>Example photos from call-outs</h2>
+    <div class="strip" id="strip"></div>
+  </div>
+  <p class="foot" id="library"></p>
+</main>
+
+<div class="bar">
+  <label class="btn primary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>Take a photo<input type="file" id="camera" accept="image/*" capture="environment" hidden></label>
+  <label class="btn ghost" title="Choose from your photos"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg><span class="hide">Library</span><input type="file" id="library-pick" accept="image/*" hidden></label>
+</div>
+
+<script>
+const DATA = /*DATA*/;
+const LIVE = /*LIVE*/;
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $ = id => document.getElementById(id);
+
+function chips(ids, r) {
+  return [...new Set(ids)].sort((a, b) => a.slice(1) - b.slice(1))
+    .map(id => r.passages.some(p => p.id === id) ? `<a class="src" href="#${r.id}-${id}">${id}</a>` : "").join("");
+}
+
+function render(r) {
+  const L = r.look, A = r.answer;
+  const verified = r.citation_checks.filter(c => c.verified).length;
+  const read = [L.brand, L.appliance, L.model_number, L.error_code && `code ${L.error_code}`].filter(Boolean).join(" · ");
+  $("intro").classList.add("hide");
+  $("result").innerHTML = `
+    <div class="card"><img class="photo" src="${esc(r.photo)}" alt="Photo from the call-out: ${esc(L.what_the_photo_shows)}">
+      <p class="note">${esc(r.note)}</p><p class="read">Read: <b>${esc(read)}</b></p></div>
+    <div class="card"><p class="summary">${esc(A.summary)}</p>
+      <span class="conf ${A.confidence}">${A.confidence} confidence</span>
+      <p class="why">${esc(A.confidence_reason)}</p>
+      <p class="iso"><b>Isolation:</b> ${esc(A.isolation)}</p></div>
+    <div class="card"><h2>Try in this order</h2>${A.steps.map((s, i) => `
+      <div class="step"><div class="num">${i + 1}</div><div><p>${esc(s.text)}${chips(s.sources, r)}</p><span class="look">Look for: ${esc(s.look_for)}</span></div></div>`).join("")}</div>
+    <div class="card"><h2>Likely causes</h2><ul>${A.likely_causes.map(c => `<li>${esc(c.text)}${chips(c.sources, r)}</li>`).join("")}</ul>
+      <h2 style="margin-top:12px">If not fixed</h2><p style="margin:0;font-size:14px">${esc(A.if_not_fixed)}</p></div>
+    <div class="card"><details id="${r.id}-sources"><summary>Sources · ${verified} of ${r.citation_checks.length} quotes checked ✓</summary>
+      <p class="why">${esc(A.coverage_note)}</p>
+      <ul class="sources">${r.passages.map(p => {
+        const cs = r.citation_checks.filter(c => c.id === p.id);
+        if (!cs.length) return "";
+        return `<li id="${r.id}-${p.id}"><span class="src" style="margin:0 6px 0 0">${p.id}</span><a class="t" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>, ${p.kind === "pdf" ? "page" : "section"} ${p.page}
+          ${cs.map(c => `<q>${esc(c.quote)}</q><span class="${c.verified ? "ok" : "bad"}">${c.verified ? "✓ found in source" : "✗ not found in source"}</span>`).join("")}</li>`;
+      }).join("")}</ul>
+      <p class="why">${r.passages.length} passages retrieved · ${Math.round(r.stats.look.seconds + r.stats.answer.seconds)} s</p></details></div>`;
+  // Tapping a source tag opens the sources list and jumps to it.
+  document.querySelectorAll("#result a.src").forEach(a => a.onclick = e => {
+    e.preventDefault(); $(`${r.id}-sources`).open = true;
+    document.getElementById(a.getAttribute("href").slice(1))?.scrollIntoView({behavior: "smooth", block: "center"});
+  });
+}
+
+function toTop() { window.scrollTo({top: 0, behavior: "smooth"}); }
+
+function showExample(id, scroll) {
+  const r = DATA.results.find(x => x.id === id);
+  if (!r) return;
+  document.querySelectorAll(".ex").forEach(b => b.classList.toggle("on", b.dataset.id === id));
+  $("compose").classList.add("hide");
+  render(r);
+  if (scroll) toTop();
+}
+
+// Taking or choosing a photo
+let chosen = null;
+function choose(file) {
+  if (!file || !file.type.startsWith("image/")) return;
+  chosen = file;
+  $("preview").src = URL.createObjectURL(file);
+  $("msg").textContent = ""; $("msg").className = "msg"; $("go").disabled = false;
+  $("result").innerHTML = ""; $("intro").classList.add("hide");
+  $("compose").classList.remove("hide");
+  document.querySelectorAll(".ex").forEach(b => b.classList.remove("on"));
+  toTop();
+}
+$("camera").onchange = e => { choose(e.target.files[0]); e.target.value = ""; };
+$("library-pick").onchange = e => { choose(e.target.files[0]); e.target.value = ""; };
+$("cancel").onclick = () => { $("compose").classList.add("hide"); if (!$("result").innerHTML) $("intro").classList.remove("hide"); };
+$("go").onclick = async () => {
+  if (!chosen) return;
+  if (!LIVE) {
+    $("msg").className = "msg off";
+    $("msg").textContent = "Live analysis is off in this online demo, so your photo hasn't been sent anywhere. The same code runs it locally. Try an example photo below to see real results.";
+    return;
+  }
+  $("go").disabled = true;
+  $("msg").className = "msg wait"; $("msg").textContent = "Reading the photo, searching the manuals, writing the answer. About a minute.";
+  const form = new FormData(); form.append("photo", chosen); form.append("note", $("note").value);
+  try {
+    const res = await fetch("api/diagnose", {method: "POST", body: form});
+    if (!res.ok) throw new Error((await res.json()).detail || res.statusText);
+    const r = await res.json();
+    $("compose").classList.add("hide"); $("note").value = "";
+    render(r); toTop();
+  } catch (err) { $("msg").className = "msg off"; $("msg").textContent = "That didn't work: " + err.message; }
+  $("go").disabled = false;
+};
+
+// Example photos
+$("strip").innerHTML = DATA.results.map(r =>
+  `<button class="ex" data-id="${r.id}"><img src="${esc(r.photo)}" alt="${esc(r.label)}" loading="lazy"><span>${esc(r.label)}</span></button>`).join("");
+document.querySelectorAll(".ex").forEach(b => b.onclick = () => showExample(b.dataset.id, true));
+$("library").textContent = `Searches ${DATA.library.docs} manuals, service sheets and support pages from ${DATA.library.brands.join(", ")} (${DATA.library.passages} pages and sections). Source links open the manufacturer's own copy.`;
+</script>
+</body>
+</html>

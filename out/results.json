@@ -1,0 +1,1236 @@
+{
+  "bosch-e07": {
+    "id": "bosch-e07",
+    "photo": "raw/01-bosch-dishwasher-e07.webp",
+    "note": "Call-out. Bosch dishwasher showing E:07 at end of cycle. Customer says dishes have been coming out wet for about a week.",
+    "label": "Bosch dishwasher, E:07",
+    "look": {
+      "appliance": "dishwasher",
+      "brand": "Bosch",
+      "model_number": null,
+      "error_code": "E:07",
+      "what_the_photo_shows": "The open inner door panel of a dishwasher, with the Cycle Status display showing E:07 in red and the cycle and option buttons (Auto, Eco, Normal, Speed 60, Rinse; Delay, Half Load, Delicate, Sanitize) either side of it. The racks above are covered in water droplets, and no brand badge or model/rating plate is visible in the frame.",
+      "search_queries": [
+        "Bosch dishwasher error code E:07",
+        "Bosch dishwasher drying fan heater fault",
+        "Bosch dishwasher dishes not drying wet at end of cycle",
+        "Bosch dishwasher rinse aid dispenser not dispensing",
+        "Bosch dishwasher service manual fault code list"
+      ]
+    },
+    "passages": [
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 2,
+        "kind": "web",
+        "query": "error code E:07",
+        "id": "S1",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      },
+      {
+        "doc_id": "bosch-shx78cm5n",
+        "page": 41,
+        "kind": "pdf",
+        "query": "Bosch dishwasher dishes not drying wet at end of cycle",
+        "id": "S2",
+        "title": "Bosch dishwasher SHX78CM5N – Use and Care Manual (US)",
+        "url": "https://media3.bosch-home.com/Documents/9001642005_C.pdf#page=41"
+      },
+      {
+        "doc_id": "bosch-shx78cm5n",
+        "page": 45,
+        "kind": "pdf",
+        "query": "Bosch dishwasher rinse aid dispenser not dispensing",
+        "id": "S3",
+        "title": "Bosch dishwasher SHX78CM5N – Use and Care Manual (US)",
+        "url": "https://media3.bosch-home.com/Documents/9001642005_C.pdf#page=45"
+      },
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 1,
+        "kind": "web",
+        "query": "Bosch dishwasher service manual fault code list",
+        "id": "S4",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      },
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 7,
+        "kind": "web",
+        "query": "Bosch dishwasher drying fan heater fault",
+        "id": "S5",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      },
+      {
+        "doc_id": "bosch-sms4emi06g",
+        "page": 52,
+        "kind": "pdf",
+        "query": "Bosch dishwasher service manual fault code list",
+        "id": "S6",
+        "title": "Bosch dishwasher SMS4EMI06G – Information for Use (UK)",
+        "url": "https://media3.bosch-home.com/Documents/9001913438_C.pdf#page=52"
+      },
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 6,
+        "kind": "web",
+        "query": "Bosch dishwasher drying fan heater fault",
+        "id": "S7",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      },
+      {
+        "doc_id": "bosch-shx78cm5n",
+        "page": 27,
+        "kind": "pdf",
+        "query": "Bosch dishwasher dishes not drying wet at end of cycle",
+        "id": "S8",
+        "title": "Bosch dishwasher SHX78CM5N – Use and Care Manual (US)",
+        "url": "https://media3.bosch-home.com/Documents/9001642005_C.pdf#page=27"
+      }
+    ],
+    "answer": {
+      "summary": "E:07 on a Bosch dishwasher is a defective Zeolite (Crystal Dry) fan motor, which matches a week of dishes coming out wet.",
+      "isolation": "Isolate at the spur before pulling the machine out; dishes and tub air will still be hot right after a cycle.",
+      "steps": [
+        {
+          "text": "Get the model number off the rating plate on the inner door edge before anything else, and note it on the job.",
+          "look_for": "A Crystal Dry / zeolite model confirms E:07 applies; a non-zeolite model means the code list may not fit.",
+          "sources": [
+            "S1",
+            "S4"
+          ]
+        },
+        {
+          "text": "Reset power at the breaker or spur for 30 seconds, then run a short cycle to the end and see whether E:07 returns.",
+          "look_for": "Code clears and stays clear = transient electronics fault. Code returns = fan motor fault confirmed.",
+          "sources": [
+            "S1",
+            "S5"
+          ]
+        },
+        {
+          "text": "While the cycle runs, check rinse aid level and dispenser, the detergent in use, and whether Extra Dry/intensive drying is activated.",
+          "look_for": "Empty rinse aid or Extra Dry off explains some wetness, but will not clear E:07.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "text": "Rule out normal condensation: droplets on racks and tub walls after a cycle are condensation drying, not a fault on their own.",
+          "look_for": "Wet tub walls alone = normal. Genuinely wet, undried dishware plus E:07 = drying system fault.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "text": "With the code confirmed after reset, treat the zeolite (Crystal Dry) fan motor as the failed part and quote for replacement.",
+          "look_for": "E:07 persisting after a 30-second power reset is the manufacturer's own trigger for the fan motor being defective.",
+          "sources": [
+            "S1",
+            "S5"
+          ]
+        },
+        {
+          "text": "Check no zeolite chamber heater code (E10 / E2120) is also logged before fitting a fan motor.",
+          "look_for": "A chamber heater code alongside E:07 means a second drying-circuit fault and a second part.",
+          "sources": [
+            "S1",
+            "S5"
+          ]
+        }
+      ],
+      "likely_causes": [
+        {
+          "text": "Zeolite (Crystal Dry) fan motor defective — the stated meaning of E07/E2130 on Bosch's error code list.",
+          "sources": [
+            "S1",
+            "S5"
+          ]
+        },
+        {
+          "text": "Secondary to the code: no rinse aid, or a combined detergent with poor drying performance, worsening the wet dishes.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "text": "Extra Dry / intensive drying not activated, so drying performance is reduced on top of the fan fault.",
+          "sources": [
+            "S2"
+          ]
+        }
+      ],
+      "if_not_fixed": "If E:07 persists after the power reset and a new fan motor, escalate to Bosch with the model number to hand for the model-specific service sheet, since the passages give no resistance or voltage test values for the zeolite fan circuit.",
+      "confidence": "medium",
+      "confidence_reason": "The code meaning is stated explicitly in Bosch's own error code list and fits the wet-dishes symptom. No model number was captured, and the passages give no test values or fan motor access procedure.",
+      "coverage_note": "Used Bosch's US owner-support error code list (E07, and E2130 as the four-digit equivalent) for the code meaning, plus the SHX78CM5N Use and Care Manual troubleshooting pages for the drying symptoms. The exact model is not identified in the photo, and no service manual with zeolite fan test values was supplied.",
+      "citations": [
+        {
+          "id": "S1",
+          "quote": "Error Code E07 The Zeolite (Crystal Dry) fan motor is defective. Reset power to breaker for 30 seconds."
+        },
+        {
+          "id": "S5",
+          "quote": "Error Code E2130 The Zeolite (Crystal Dry) fan motor is defective."
+        },
+        {
+          "id": "S2",
+          "quote": "Use rinse aid to improve drying performance."
+        },
+        {
+          "id": "S2",
+          "quote": "Extra Dry/intensive drying not activated to improve drying performance. Activate Extra Dry/intensive drying."
+        },
+        {
+          "id": "S2",
+          "quote": "Condensation drying creates water droplets in the tub. This is normal."
+        },
+        {
+          "id": "S4",
+          "quote": "Before contacting us, please find your dishwasher model number and have it ready."
+        }
+      ]
+    },
+    "citation_checks": [
+      {
+        "id": "S1",
+        "quote": "Error Code E07 The Zeolite (Crystal Dry) fan motor is defective. Reset power to breaker for 30 seconds.",
+        "verified": true
+      },
+      {
+        "id": "S5",
+        "quote": "Error Code E2130 The Zeolite (Crystal Dry) fan motor is defective.",
+        "verified": true
+      },
+      {
+        "id": "S2",
+        "quote": "Use rinse aid to improve drying performance.",
+        "verified": true
+      },
+      {
+        "id": "S2",
+        "quote": "Extra Dry/intensive drying not activated to improve drying performance. Activate Extra Dry/intensive drying.",
+        "verified": true
+      },
+      {
+        "id": "S2",
+        "quote": "Condensation drying creates water droplets in the tub. This is normal.",
+        "verified": true
+      },
+      {
+        "id": "S4",
+        "quote": "Before contacting us, please find your dishwasher model number and have it ready.",
+        "verified": true
+      }
+    ],
+    "stats": {
+      "look": {
+        "seconds": 17.1,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      },
+      "answer": {
+        "seconds": 35.6,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      }
+    }
+  },
+  "bosch-e18": {
+    "id": "bosch-e18",
+    "photo": "raw/02-bosch-dishwasher-e18.webp",
+    "note": "Call-out. Bosch dishwasher stopped mid-wash with this. Customer says it's the second time this week.",
+    "label": "Bosch dishwasher, E18",
+    "look": {
+      "appliance": "dishwasher",
+      "brand": "Bosch",
+      "model_number": null,
+      "error_code": "E18",
+      "what_the_photo_shows": "A Bosch dishwasher with the door open, showing the upper basket and the control panel strip along the door edge. The display reads \"Fault - E18 / Water supply fault.\" with a \"continue +\" prompt; no model number is legible on the rating plate.",
+      "search_queries": [
+        "Bosch dishwasher error code E18",
+        "Bosch dishwasher water supply fault troubleshooting",
+        "Bosch dishwasher water inlet valve filter clean",
+        "Bosch dishwasher Aquastop inlet hose not filling",
+        "Bosch dishwasher flow meter water intake service sheet"
+      ]
+    },
+    "passages": [
+      {
+        "doc_id": "bosch-us-e18",
+        "page": 1,
+        "kind": "web",
+        "query": "error code E18",
+        "id": "S1",
+        "title": "Bosch dishwasher error E18 (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-error-e18"
+      },
+      {
+        "doc_id": "bosch-sms4emi06g",
+        "page": 40,
+        "kind": "pdf",
+        "query": "Bosch dishwasher water supply fault troubleshooting",
+        "id": "S2",
+        "title": "Bosch dishwasher SMS4EMI06G – Information for Use (UK)",
+        "url": "https://media3.bosch-home.com/Documents/9001913438_C.pdf#page=40"
+      },
+      {
+        "doc_id": "bosch-shx78cm5n",
+        "page": 38,
+        "kind": "pdf",
+        "query": "Bosch dishwasher water inlet valve filter clean",
+        "id": "S3",
+        "title": "Bosch dishwasher SHX78CM5N – Use and Care Manual (US)",
+        "url": "https://media3.bosch-home.com/Documents/9001642005_C.pdf#page=38"
+      },
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 8,
+        "kind": "web",
+        "query": "Bosch dishwasher flow meter water intake service sheet",
+        "id": "S4",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      },
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 4,
+        "kind": "web",
+        "query": "error code E18",
+        "id": "S5",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      },
+      {
+        "doc_id": "bosch-sms4emi06g",
+        "page": 39,
+        "kind": "pdf",
+        "query": "Bosch dishwasher water supply fault troubleshooting",
+        "id": "S6",
+        "title": "Bosch dishwasher SMS4EMI06G – Information for Use (UK)",
+        "url": "https://media3.bosch-home.com/Documents/9001913438_C.pdf#page=39"
+      },
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 3,
+        "kind": "web",
+        "query": "Bosch dishwasher flow meter water intake service sheet",
+        "id": "S7",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      },
+      {
+        "doc_id": "bosch-sms4emi06g",
+        "page": 10,
+        "kind": "pdf",
+        "query": "Bosch dishwasher Aquastop inlet hose not filling",
+        "id": "S8",
+        "title": "Bosch dishwasher SMS4EMI06G – Information for Use (UK)",
+        "url": "https://media3.bosch-home.com/Documents/9001913438_C.pdf#page=10"
+      }
+    ],
+    "answer": {
+      "summary": "Intermittent water intake restriction — most likely a partially blocked inlet/AquaStop hose filter or a furred-up service tap dropping supply below the required 10 l/min.",
+      "isolation": "Switch off at the spur and close the inlet tap before unscrewing the water connection; expect residual water in the hose.",
+      "steps": [
+        {
+          "text": "Pull the machine forward. Check the tap is fully open and the inlet hose is not kinked, crushed at the plinth, or damaged along its run.",
+          "look_for": "A kink or crush means intake starves on refill; straighten and re-run the hose.",
+          "sources": [
+            "S1",
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "Flow-rate test at the tap: time a bucket fill with the supply fully open.",
+          "look_for": "Under 10 l/min confirms a supply-side restriction. Above 10 l/min points downstream of the tap.",
+          "sources": [
+            "S1",
+            "S6"
+          ]
+        },
+        {
+          "text": "Appliance off, plug out, tap off. Unscrew the water connection, remove the filter from the inlet hose, clean it, re-insert, screw back on, check for leaks.",
+          "look_for": "Grit or scale in the gauze explains a fault returning every few days.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "text": "Operate the service valve through full travel and watch flow under sustained draw.",
+          "look_for": "Stiff handle or flow tailing off means the tap is jammed or furred up and needs replacing.",
+          "sources": [
+            "S6"
+          ]
+        },
+        {
+          "text": "Switch off at the fuse or unplug, wait at least 2 minutes, restore power, switch on and run a fill cycle.",
+          "look_for": "Fills and runs = restriction cleared. Code returns = technical fault; record code and escalate.",
+          "sources": [
+            "S6",
+            "S3"
+          ]
+        }
+      ],
+      "likely_causes": [
+        {
+          "text": "Filter in the water connection of the supply or AquaStop hose is partially blocked with grit or scale.",
+          "sources": [
+            "S2"
+          ]
+        },
+        {
+          "text": "Water tap jammed or furred up, giving less than the required 10 l/min flow rate.",
+          "sources": [
+            "S6"
+          ]
+        },
+        {
+          "text": "Inlet hose kinked, crushed or damaged behind the appliance.",
+          "sources": [
+            "S1",
+            "S5",
+            "S6"
+          ]
+        }
+      ],
+      "if_not_fixed": "If flow at the tap measures 10 l/min or more with a clean filter and the code still returns, treat it as an internal intake/filling-system fault, record the code and escalate to Bosch. The passages route flow-meter failures to separate codes (E14/E3000), so do not condemn the flow meter on an E18 alone.",
+      "confidence": "medium",
+      "confidence_reason": "E18's meaning is covered directly by Bosch's own error-code list, but the step-by-step remedies come from the water-supply fault entries of sister models rather than the machine on site.",
+      "coverage_note": "Model number not legible, so E18 is taken from the Bosch US error-code list (S1, S5, plus the identical E3200 wording in S4), and the detailed remedies from the SMS4EMI06G UK manual and SHX78CM5N US manual water-supply fault entries (S2, S3, S6). No service sheet for the specific model was available, and no passage gives flow-meter or inlet-valve test values.",
+      "citations": [
+        {
+          "id": "S5",
+          "quote": "Error Code E18 There is an issue with water flow into the dishwasher. The water level is too low, or water is not being pumped correctly."
+        },
+        {
+          "id": "S1",
+          "quote": "Check the inlet hose and make sure it isn't kinked or damaged. 2. Make sure the water supply is turned on. The water flow rate should be 10 l/min."
+        },
+        {
+          "id": "S2",
+          "quote": "The filters in the water connection of the supply or AquaStop hose are blocked."
+        },
+        {
+          "id": "S2",
+          "quote": "Remove the filter from the inlet hose 6. Clean the filter. 7. Re-insert the filter in the inlet hose. 8. Screw the water connection back on."
+        },
+        {
+          "id": "S6",
+          "quote": "Water tap is jammed or furred up. Turn on the water tap. The flow rate must be at least 10 l/min when the water supply is open."
+        },
+        {
+          "id": "S6",
+          "quote": "Unplug the appliance or switch off the fuse. 3. Wait at least 2 minutes."
+        }
+      ]
+    },
+    "citation_checks": [
+      {
+        "id": "S5",
+        "quote": "Error Code E18 There is an issue with water flow into the dishwasher. The water level is too low, or water is not being pumped correctly.",
+        "verified": true
+      },
+      {
+        "id": "S1",
+        "quote": "Check the inlet hose and make sure it isn't kinked or damaged. 2. Make sure the water supply is turned on. The water flow rate should be 10 l/min.",
+        "verified": true
+      },
+      {
+        "id": "S2",
+        "quote": "The filters in the water connection of the supply or AquaStop hose are blocked.",
+        "verified": true
+      },
+      {
+        "id": "S2",
+        "quote": "Remove the filter from the inlet hose 6. Clean the filter. 7. Re-insert the filter in the inlet hose. 8. Screw the water connection back on.",
+        "verified": true
+      },
+      {
+        "id": "S6",
+        "quote": "Water tap is jammed or furred up. Turn on the water tap. The flow rate must be at least 10 l/min when the water supply is open.",
+        "verified": true
+      },
+      {
+        "id": "S6",
+        "quote": "Unplug the appliance or switch off the fuse. 3. Wait at least 2 minutes.",
+        "verified": true
+      }
+    ],
+    "stats": {
+      "look": {
+        "seconds": 13.4,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      },
+      "answer": {
+        "seconds": 45.4,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      }
+    }
+  },
+  "beko-drain": {
+    "id": "beko-drain",
+    "photo": "raw/03-washer-drain-filter.png",
+    "note": "Beko washing machine, won't drain, water left in drum. Took the filter cover off at the bottom front, this is what's behind it.",
+    "label": "Beko washer won't drain",
+    "look": {
+      "appliance": "washing machine",
+      "brand": "Beko",
+      "model_number": null,
+      "error_code": null,
+      "what_the_photo_shows": "The open filter recess at the bottom front of the machine with the cover panel swung aside, showing the white screw-in drain pump filter cap with its turn handle still seated in the housing. A short black emergency drain hose lies coiled in the recess below the filter, and there is visible lint and grey debris around the housing rim and floor of the compartment.",
+      "search_queries": [
+        "Beko washing machine drain pump filter cleaning",
+        "Beko washing machine will not drain water left in drum",
+        "Beko washing machine emergency drain hose",
+        "Beko washing machine drain pump blocked troubleshooting",
+        "Beko washing machine service manual drain pump removal"
+      ]
+    },
+    "passages": [
+      {
+        "doc_id": "beko-bdt512844s",
+        "page": 41,
+        "kind": "pdf",
+        "query": "Beko washing machine drain pump filter cleaning",
+        "id": "S1",
+        "title": "Beko washer-dryer BDT512844S – User Manual",
+        "url": "https://beko.com/content/dam/italy-it-aem/italy-it-aemProductCatalog/product-documents/7178558600-BDT512844S/en-US-7178558600-MDM2-USER-MANUAL-FILE-en-US.pdf#page=41"
+      },
+      {
+        "doc_id": "beko-bflb8010w",
+        "page": 32,
+        "kind": "pdf",
+        "query": "Beko washing machine will not drain water left in drum",
+        "id": "S2",
+        "title": "Beko washing machine BFLB8010W – User Manual",
+        "url": "https://www.beko.com/content/dam/australia-au-aem/australia-au-aemProductCatalog/product-documents/457100019700-BFLB8010W/en-US-457100019700-MDM2-USER-MANUAL-FILE-en-US.pdf#page=32"
+      },
+      {
+        "doc_id": "beko-bflb8010w",
+        "page": 34,
+        "kind": "pdf",
+        "query": "Beko washing machine service manual drain pump removal",
+        "id": "S3",
+        "title": "Beko washing machine BFLB8010W – User Manual",
+        "url": "https://www.beko.com/content/dam/australia-au-aem/australia-au-aemProductCatalog/product-documents/457100019700-BFLB8010W/en-US-457100019700-MDM2-USER-MANUAL-FILE-en-US.pdf#page=34"
+      },
+      {
+        "doc_id": "beko-b3wm4841w2",
+        "page": 32,
+        "kind": "pdf",
+        "query": "Beko washing machine will not drain water left in drum",
+        "id": "S4",
+        "title": "Beko washing machine B3WM4841W2 – User Manual",
+        "url": "https://www.beko.com/content/dam/netherlands-nl-aem/netherlands-nl-aemProductCatalog/product-documents/7100084000-B3WM4841W2/en-US-7100084000-MDM2-USER-MANUAL-FILE-en-US.pdf#page=32"
+      },
+      {
+        "doc_id": "beko-bflb8010w",
+        "page": 33,
+        "kind": "pdf",
+        "query": "Beko washing machine emergency drain hose",
+        "id": "S5",
+        "title": "Beko washing machine BFLB8010W – User Manual",
+        "url": "https://www.beko.com/content/dam/australia-au-aem/australia-au-aemProductCatalog/product-documents/457100019700-BFLB8010W/en-US-457100019700-MDM2-USER-MANUAL-FILE-en-US.pdf#page=33"
+      },
+      {
+        "doc_id": "beko-b3wm4841w2",
+        "page": 34,
+        "kind": "pdf",
+        "query": "Beko washing machine drain pump blocked troubleshooting",
+        "id": "S6",
+        "title": "Beko washing machine B3WM4841W2 – User Manual",
+        "url": "https://www.beko.com/content/dam/netherlands-nl-aem/netherlands-nl-aemProductCatalog/product-documents/7100084000-B3WM4841W2/en-US-7100084000-MDM2-USER-MANUAL-FILE-en-US.pdf#page=34"
+      },
+      {
+        "doc_id": "beko-bdin38450c",
+        "page": 12,
+        "kind": "pdf",
+        "query": "Beko washing machine service manual drain pump removal",
+        "id": "S7",
+        "title": "Beko dishwasher BDIN38450C – User Manual",
+        "url": "https://bekoplc.blob.core.windows.net/bekoupload/manuals/BDIN38450C.pdf#page=12"
+      },
+      {
+        "doc_id": "beko-bdt512844s",
+        "page": 17,
+        "kind": "pdf",
+        "query": "Beko washing machine emergency drain hose",
+        "id": "S8",
+        "title": "Beko washer-dryer BDT512844S – User Manual",
+        "url": "https://beko.com/content/dam/italy-it-aem/italy-it-aemProductCatalog/product-documents/7178558600-BDT512844S/en-US-7178558600-MDM2-USER-MANUAL-FILE-en-US.pdf#page=17"
+      }
+    ],
+    "answer": {
+      "summary": "Blocked drain pump filter — the Beko manuals state that if the machine fails to drain, the pump filter is clogged, consistent with the lint and grey debris visible around the housing.",
+      "isolation": "Unplug at the socket before opening the filter and let the drum water cool — it can be up to 90 °C — with a container and cloth ready.",
+      "steps": [
+        {
+          "text": "Before opening anything, check the drain hose outside: kinks, crushing behind the machine, height 40–90 cm, end not inserted more than 15 cm into the drain.",
+          "look_for": "A kink, or hose end sitting in waste water — either blocks discharge with no internal fault.",
+          "sources": [
+            "S3",
+            "S6",
+            "S8"
+          ]
+        },
+        {
+          "text": "Pull the emergency draining hose from its seat, put the end in a large container, pull the plug and drain, re-plugging to empty the container as needed.",
+          "look_for": "Little or no flow with a full drum means the blockage is upstream of the filter chamber.",
+          "sources": [
+            "S5"
+          ]
+        },
+        {
+          "text": "Unscrew the pump filter anticlockwise and inspect the filter and housing.",
+          "look_for": "Lint mat, coins, buttons or wire. A hard substance in the filter is a listed cause of no drain and noise.",
+          "sources": [
+            "S1",
+            "S3",
+            "S6"
+          ]
+        },
+        {
+          "text": "Clean all residues inside the filter and any fibres around the pump impeller region, then turn the impeller by hand.",
+          "look_for": "Impeller should spin freely; stiff or jammed indicates fibre wrap or a foreign body behind the filter.",
+          "sources": [
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "Refit the filter and cap correctly — two-piece cap closes by pressing the tab, one-piece seats the lower tabs first — replug the emergency hose, then run Spin/Pump.",
+          "look_for": "Full drain and no leak at the cap confirms the fix; door lock should release once drained.",
+          "sources": [
+            "S3",
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "If filter and hose are clear and it still will not drain, move to the drain pump itself and its supply — not covered by these passages.",
+          "look_for": "Dead pump with clear waterway points to a seized impeller, open winding or supply fault.",
+          "sources": [
+            "S3",
+            "S6"
+          ]
+        }
+      ],
+      "likely_causes": [
+        {
+          "text": "Pump filter clogged with fibres and lint, matching the debris visible in the recess.",
+          "sources": [
+            "S2",
+            "S3",
+            "S6"
+          ]
+        },
+        {
+          "text": "Hard object such as a coin or button trapped in the filter, fouling the pump impeller.",
+          "sources": [
+            "S5",
+            "S6"
+          ]
+        },
+        {
+          "text": "Drain hose clogged, kinked, or installed too low or too far into the waste.",
+          "sources": [
+            "S3",
+            "S8"
+          ]
+        }
+      ],
+      "if_not_fixed": "A clear filter and clear hose with no drain points past these manuals: check the drain pump winding and supply at its connector, and the sump-to-pump hose for a blockage not reachable through the filter aperture. No pump test values appear in the supplied passages.",
+      "confidence": "high",
+      "confidence_reason": "Three Beko manuals give the same troubleshooting entry naming a clogged pump filter and a clogged or kinked drain hose as the causes of no drain. Confidence drops for anything beyond the filter, as no pump test data is supplied.",
+      "coverage_note": "No model number was captured on site, so the generic Beko pump-filter and drain procedure was used from the BFLB8010W manual (S2, S3, S5), with the identical text in B3WM4841W2 (S6) and BDT512844S (S1), plus drain-hose installation limits from BDT512844S (S8). The passages contain no error-code list or drain pump electrical test values.",
+      "citations": [
+        {
+          "id": "S2",
+          "quote": "If the product fails to drain water inside it, the pump filter is clogged."
+        },
+        {
+          "id": "S3",
+          "quote": "The product does not drain water. • The water drain hose may be clogged or kinked. >>> Clean or straighten the hose."
+        },
+        {
+          "id": "S5",
+          "quote": "Temperature of the water inside the product may rise up to 90 ºC. To avoid the risk of scalding"
+        },
+        {
+          "id": "S5",
+          "quote": "Pull the emergency draining hose out of its seat."
+        },
+        {
+          "id": "S5",
+          "quote": "Clean any residues inside the filter as well as fibres, if any, around the pump impeller region."
+        },
+        {
+          "id": "S8",
+          "quote": "do not immerse the end of the hose into the waste water or do not insert it into the drain for more than 15 cm"
+        }
+      ]
+    },
+    "citation_checks": [
+      {
+        "id": "S2",
+        "quote": "If the product fails to drain water inside it, the pump filter is clogged.",
+        "verified": true
+      },
+      {
+        "id": "S3",
+        "quote": "The product does not drain water. • The water drain hose may be clogged or kinked. >>> Clean or straighten the hose.",
+        "verified": true
+      },
+      {
+        "id": "S5",
+        "quote": "Temperature of the water inside the product may rise up to 90 ºC. To avoid the risk of scalding",
+        "verified": true
+      },
+      {
+        "id": "S5",
+        "quote": "Pull the emergency draining hose out of its seat.",
+        "verified": true
+      },
+      {
+        "id": "S5",
+        "quote": "Clean any residues inside the filter as well as fibres, if any, around the pump impeller region.",
+        "verified": true
+      },
+      {
+        "id": "S8",
+        "quote": "do not immerse the end of the hose into the waste water or do not insert it into the drain for more than 15 cm",
+        "verified": true
+      }
+    ],
+    "stats": {
+      "look": {
+        "seconds": 10.5,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      },
+      "answer": {
+        "seconds": 51.0,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      }
+    }
+  },
+  "bosch-leak": {
+    "id": "bosch-leak",
+    "photo": "raw/04-dishwasher-side-panel.png",
+    "note": "Bosch dishwasher, customer reports water on the kitchen floor. Side panel off, this is what's behind it.",
+    "label": "Bosch dishwasher leaking",
+    "look": {
+      "appliance": "dishwasher",
+      "brand": "Bosch",
+      "model_number": null,
+      "error_code": null,
+      "what_the_photo_shows": "The left side of a dishwasher with the side panel removed, showing the translucent plastic side reservoir/water-softener housing, two clear vertical tubes with grey connector collars, a corrugated hose and braided hose behind the tank, white polystyrene sound insulation and a yellow earth wire. A blue and white cloth is lying in the base tray, apparently placed to catch water.",
+      "search_queries": [
+        "Bosch dishwasher water leaking from base",
+        "Bosch dishwasher anti-flood device activated base tray float",
+        "Bosch dishwasher water softener housing leak repair manual",
+        "Bosch dishwasher hose connection leak service sheet",
+        "Bosch dishwasher side panel removal access water inlet"
+      ]
+    },
+    "passages": [
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 12,
+        "kind": "web",
+        "query": "Bosch dishwasher water leaking from base",
+        "id": "S1",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      },
+      {
+        "doc_id": "bosch-sms4emi06g",
+        "page": 33,
+        "kind": "pdf",
+        "query": "Bosch dishwasher anti-flood device activated base tray float",
+        "id": "S2",
+        "title": "Bosch dishwasher SMS4EMI06G – Information for Use (UK)",
+        "url": "https://media3.bosch-home.com/Documents/9001913438_C.pdf#page=33"
+      },
+      {
+        "doc_id": "bosch-sms4emi06g",
+        "page": 52,
+        "kind": "pdf",
+        "query": "Bosch dishwasher water softener housing leak repair manual",
+        "id": "S3",
+        "title": "Bosch dishwasher SMS4EMI06G – Information for Use (UK)",
+        "url": "https://media3.bosch-home.com/Documents/9001913438_C.pdf#page=52"
+      },
+      {
+        "doc_id": "bosch-sms4emi06g",
+        "page": 40,
+        "kind": "pdf",
+        "query": "Bosch dishwasher hose connection leak service sheet",
+        "id": "S4",
+        "title": "Bosch dishwasher SMS4EMI06G – Information for Use (UK)",
+        "url": "https://media3.bosch-home.com/Documents/9001913438_C.pdf#page=40"
+      },
+      {
+        "doc_id": "bosch-shx78cm5n",
+        "page": 36,
+        "kind": "pdf",
+        "query": "Bosch dishwasher side panel removal access water inlet",
+        "id": "S5",
+        "title": "Bosch dishwasher SHX78CM5N – Use and Care Manual (US)",
+        "url": "https://media3.bosch-home.com/Documents/9001642005_C.pdf#page=36"
+      },
+      {
+        "doc_id": "bosch-shx78cm5n",
+        "page": 7,
+        "kind": "pdf",
+        "query": "Bosch dishwasher water leaking from base",
+        "id": "S6",
+        "title": "Bosch dishwasher SHX78CM5N – Use and Care Manual (US)",
+        "url": "https://media3.bosch-home.com/Documents/9001642005_C.pdf#page=7"
+      },
+      {
+        "doc_id": "bosch-sms4emi06g",
+        "page": 34,
+        "kind": "pdf",
+        "query": "Bosch dishwasher anti-flood device activated base tray float",
+        "id": "S7",
+        "title": "Bosch dishwasher SMS4EMI06G – Information for Use (UK)",
+        "url": "https://media3.bosch-home.com/Documents/9001913438_C.pdf#page=34"
+      },
+      {
+        "doc_id": "bosch-us-error-codes",
+        "page": 10,
+        "kind": "web",
+        "query": "Bosch dishwasher water softener housing leak repair manual",
+        "id": "S8",
+        "title": "Bosch dishwasher error codes (Bosch US owner support)",
+        "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes"
+      }
+    ],
+    "answer": {
+      "summary": "Most likely a leak from one of the left-side hose/softener-housing joints dripping into the base tray, which is also what triggers the base water sensor.",
+      "isolation": "Turn off the water tap and pull the mains plug before working in the base tray, and dry the tray out so a fresh leak can be read.",
+      "steps": [
+        {
+          "text": "Before you kill the power, note any beep pattern or code on the panel.",
+          "look_for": "3 beeps indicates a leak pooling at the base; 5 beeps indicates base water triggering the sensor.",
+          "sources": [
+            "S1"
+          ]
+        },
+        {
+          "text": "Dry the base tray completely, restore the tap and run a short programme with the side still open, watching the two grey connector collars, the softener housing and the hoses behind it.",
+          "look_for": "A drip tracking down to the tray identifies the joint; a tray still dry after a full fill clears the left side.",
+          "sources": [
+            "S1",
+            "S6"
+          ]
+        },
+        {
+          "text": "Unscrew the water connection, remove and clean the inlet/AquaStop filter, refit, then check the water connection for leaks as the E:32-00 procedure requires.",
+          "look_for": "A weep at the thread or filter seat means reseal or renew; heavy debris also explains slow filling.",
+          "sources": [
+            "S4"
+          ]
+        },
+        {
+          "text": "Remove the filter system and check the wastewater pump cover is clicked into position, and clean the pump and sump.",
+          "look_for": "A loose cover leaks into the base on drain; clicking it home should stop tray water (E:61-02, not an appliance fault).",
+          "sources": [
+            "S4",
+            "S8",
+            "S5"
+          ]
+        },
+        {
+          "text": "Clean the drain filter and door seal, then run the hoses for clogs, splits and kinks, including the wastewater hose and its siphon connection.",
+          "look_for": "A wet patch or split along a hose, or soiling on the seal, marks the leak path; kinks give E:61-03.",
+          "sources": [
+            "S1",
+            "S4",
+            "S5"
+          ]
+        },
+        {
+          "text": "If the tub overfills or water runs in with the programme off, treat the fill valve as passing.",
+          "look_for": "Continuous fill is the documented E:34-00 cause: turn off the tap, then valve/AquaStop assembly.",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "likely_causes": [
+        {
+          "text": "Leaking water connection or hose joint on the left side; the manual specifically requires checking the water connection for leaks after any inlet work.",
+          "sources": [
+            "S4",
+            "S1"
+          ]
+        },
+        {
+          "text": "Loose wastewater pump cover or blocked pump letting water into the base on drain (E:61-02, not an appliance fault).",
+          "sources": [
+            "S4",
+            "S8"
+          ]
+        },
+        {
+          "text": "Fill valve passing, water continuously running into the appliance and overflowing (E:34-00).",
+          "sources": [
+            "S4"
+          ]
+        }
+      ],
+      "if_not_fixed": "If a watched fill produces no drip at any joint and the pump cover and seal are sound, suspect the softener housing or tank seam itself, which these passages do not cover. The documented route for continuous water ingress is tap off and Bosch Customer Service.",
+      "confidence": "low",
+      "confidence_reason": "The passages only give generic leak checks and a few error codes; no model number was supplied and no passage covers the side water-softener housing, the base tray or the anti-flood float.",
+      "coverage_note": "No model number given, so the SMS4EMI06G UK Information for Use troubleshooting table and the Bosch US error-code support page were used, plus SHX78CM5N filter and safety pages. Nothing in these documents covers the translucent side reservoir/softener housing, the base tray or the anti-flood float switch, so that part of the diagnosis is not documented.",
+      "citations": [
+        {
+          "id": "S1",
+          "quote": "This pattern usually indicates a leak with water pooling at the base of the dishwasher."
+        },
+        {
+          "id": "S1",
+          "quote": "one common reason is water at the base triggering the sensor, possibly requiring technician assistance to resolve"
+        },
+        {
+          "id": "S4",
+          "quote": "Check the water connection for leaks."
+        },
+        {
+          "id": "S4",
+          "quote": "Water is continuously running into the appliance. 1. Turn off the water tap."
+        },
+        {
+          "id": "S4",
+          "quote": "Wastewater pump is blocked or the cover of the wastewater pump is loose."
+        },
+        {
+          "id": "S6",
+          "quote": "do not allow wet areas to remain around or under the dishwasher"
+        }
+      ]
+    },
+    "citation_checks": [
+      {
+        "id": "S1",
+        "quote": "This pattern usually indicates a leak with water pooling at the base of the dishwasher.",
+        "verified": true
+      },
+      {
+        "id": "S1",
+        "quote": "one common reason is water at the base triggering the sensor, possibly requiring technician assistance to resolve",
+        "verified": true
+      },
+      {
+        "id": "S4",
+        "quote": "Check the water connection for leaks.",
+        "verified": true
+      },
+      {
+        "id": "S4",
+        "quote": "Water is continuously running into the appliance. 1. Turn off the water tap.",
+        "verified": true
+      },
+      {
+        "id": "S4",
+        "quote": "Wastewater pump is blocked or the cover of the wastewater pump is loose.",
+        "verified": true
+      },
+      {
+        "id": "S6",
+        "quote": "do not allow wet areas to remain around or under the dishwasher",
+        "verified": true
+      }
+    ],
+    "stats": {
+      "look": {
+        "seconds": 14.4,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      },
+      "answer": {
+        "seconds": 55.6,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      }
+    }
+  },
+  "whirlpool-spin": {
+    "id": "whirlpool-spin",
+    "photo": "raw/05-whirlpool-top-loader.png",
+    "note": "Whirlpool top loader. Finishes the wash but clothes come out soaking. No code on the display.",
+    "label": "Whirlpool won't spin",
+    "look": {
+      "appliance": "washing machine (top-load washer)",
+      "brand": "Whirlpool",
+      "model_number": null,
+      "error_code": null,
+      "what_the_photo_shows": "A Whirlpool top-load washer photographed from above with the lid open, showing the stainless perforated drum and a low-profile impeller plate in the base rather than a centre agitator. The console carries the Whirlpool badge and the bilingual warning label, but no model number is readable and the display shows no code; the note says the machine completes the wash but leaves clothes soaking.",
+      "search_queries": [
+        "Whirlpool top load washer clothes still wet at end of cycle",
+        "Whirlpool washer does not spin",
+        "Whirlpool top load washer drain pump filter",
+        "Whirlpool washer lid lock switch spin fault",
+        "Whirlpool top load washer out of balance load not spinning"
+      ]
+    },
+    "passages": [
+      {
+        "doc_id": "whirlpool-w11042232",
+        "page": 16,
+        "kind": "pdf",
+        "query": "Whirlpool top load washer clothes still wet at end of cycle",
+        "id": "S1",
+        "title": "Whirlpool top-loading HE washer – Use & Care Guide W11042232",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201708/UseandCareGuide-W11042232-RevA.pdf#page=16"
+      },
+      {
+        "doc_id": "whirlpool-w10420499",
+        "page": 7,
+        "kind": "pdf",
+        "query": "Whirlpool washer does not spin",
+        "id": "S2",
+        "title": "Whirlpool top-loading HE washer – Use and Care Guide W10420499",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201106/owners-manual-W10420499-RevA.pdf#page=7"
+      },
+      {
+        "doc_id": "whirlpool-w11320651",
+        "page": 9,
+        "kind": "pdf",
+        "query": "Whirlpool top load washer drain pump filter",
+        "id": "S3",
+        "title": "Whirlpool washer/dryer – Tech Sheet W11320651 (service technicians)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201905/tech-sheet-w11320651-rev-b.pdf#page=9"
+      },
+      {
+        "doc_id": "whirlpool-w11042232",
+        "page": 19,
+        "kind": "pdf",
+        "query": "Whirlpool washer lid lock switch spin fault",
+        "id": "S4",
+        "title": "Whirlpool top-loading HE washer – Use & Care Guide W11042232",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201708/UseandCareGuide-W11042232-RevA.pdf#page=19"
+      },
+      {
+        "doc_id": "whirlpool-w10420499",
+        "page": 13,
+        "kind": "pdf",
+        "query": "Whirlpool top load washer out of balance load not spinning",
+        "id": "S5",
+        "title": "Whirlpool top-loading HE washer – Use and Care Guide W10420499",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201106/owners-manual-W10420499-RevA.pdf#page=13"
+      },
+      {
+        "doc_id": "whirlpool-w11042232",
+        "page": 17,
+        "kind": "pdf",
+        "query": "Whirlpool top load washer clothes still wet at end of cycle",
+        "id": "S6",
+        "title": "Whirlpool top-loading HE washer – Use & Care Guide W11042232",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201708/UseandCareGuide-W11042232-RevA.pdf#page=17"
+      },
+      {
+        "doc_id": "whirlpool-w11320651",
+        "page": 10,
+        "kind": "pdf",
+        "query": "Whirlpool top load washer drain pump filter",
+        "id": "S7",
+        "title": "Whirlpool washer/dryer – Tech Sheet W11320651 (service technicians)",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201905/tech-sheet-w11320651-rev-b.pdf#page=10"
+      },
+      {
+        "doc_id": "whirlpool-w10420499",
+        "page": 4,
+        "kind": "pdf",
+        "query": "Whirlpool washer lid lock switch spin fault",
+        "id": "S8",
+        "title": "Whirlpool top-loading HE washer – Use and Care Guide W10420499",
+        "url": "https://www.whirlpool.com/content/dam/global/documents/201106/owners-manual-W10420499-RevA.pdf#page=4"
+      }
+    ],
+    "answer": {
+      "summary": "Most likely a drain/spin extraction fault rather than a control fault: a tightly packed or off-balance load (or low spin speed selection) on a partially restricted drain path, which the Use & Care guides list verbatim as \"Washer not draining/spinning; loads are still wet\".",
+      "isolation": "Unplug before pulling the pump filter or air trap, and drain the tub down the hose into a bucket first — on a top-loader the base holds the standing water.",
+      "steps": [
+        {
+          "text": "Before touching anything, note the cycle and spin speed the customer uses and whether water is still standing in the tub at the end of the cycle.",
+          "look_for": "Standing water = drain fault. Tub empty but load soaking = spin fault or a low-spin cycle.",
+          "sources": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "text": "Redistribute the wet load in loose heaps evenly around the washplate, close the lid, and run Rinse/Drain & Spin at high spin speed.",
+          "look_for": "Load comes out spun = packing/balance or spin speed only. Still soaking = drain or drive fault.",
+          "sources": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "text": "Check detergent type and dose. Non-HE or over-dosed HE detergent slows or stops drain and spin. Run Rinse & Spin with no detergent added.",
+          "look_for": "Suds standing above the washplate, or drain that clears once sudsing is flushed out.",
+          "sources": [
+            "S1",
+            "S6"
+          ]
+        },
+        {
+          "text": "Check drain hose routing: no more than 4.5 in (114 mm) into the standpipe, end below 96 in (2.4 m), no kinks, clogs or taped-over opening.",
+          "look_for": "Siphoning or restricted discharge; correcting routing and clearing clogs restores full drain and spin.",
+          "sources": [
+            "S6",
+            "S3"
+          ]
+        },
+        {
+          "text": "Pull the drain pump filter and air trap, and check for coins or small items in the pump or trapped between basket and outer tub.",
+          "look_for": "Coins, wire or lint in the filter or on the impeller — clearing restores drain speed.",
+          "sources": [
+            "S1",
+            "S3",
+            "S5"
+          ]
+        },
+        {
+          "text": "If drain path is clear, run TEST #8 Drain Pump/Recirculation Pump, then TEST #3 Motor Circuit, checking harness continuity and connections between ACU and motor.",
+          "look_for": "Pump not energising or open winding = pump. Basket obstruction or locked rotor = drive/motor fault.",
+          "sources": [
+            "S3",
+            "S7"
+          ]
+        }
+      ],
+      "likely_causes": [
+        {
+          "text": "Tightly packed or off-balance load, or a cycle with lower spin speed, so the final spin extracts less water.",
+          "sources": [
+            "S1",
+            "S6"
+          ]
+        },
+        {
+          "text": "Partial drain restriction: small item caught in the pump or between basket and tub, blocked filter, or bad drain hose installation.",
+          "sources": [
+            "S1",
+            "S3",
+            "S6"
+          ]
+        },
+        {
+          "text": "Excess suds from regular (non-HE) detergent or too much HE detergent slowing or stopping draining and spinning.",
+          "sources": [
+            "S6",
+            "S1"
+          ]
+        }
+      ],
+      "if_not_fixed": "Enter service diagnostics to read any stored F-codes the display is not showing in normal use (F9E1 long drain, F7E9 locked rotor) and work the referenced tests. If the pump and motor circuit both pass, suspect the drain pump itself or an obstruction between spin basket and outer tub.",
+      "confidence": "medium",
+      "confidence_reason": "The symptom matches a named troubleshooting entry in two Whirlpool top-load HE guides word for word, but with no model number and no error code the passages cannot narrow it between load/drain/pump.",
+      "coverage_note": "No model number is readable, so I used the Whirlpool top-load HE Use & Care Guides W11042232 (pages 16, 17, 19) and W10420499 (pages 4, 7, 13) for the symptom and cycle/spin behaviour. Component tests come from Tech Sheet W11320651, which is a Whirlpool washer/dryer sheet and may not be this exact platform — no top-load pump resistance values or test points appear in the passages supplied.",
+      "citations": [
+        {
+          "id": "S1",
+          "quote": "Tightly packed loads may not allow the washer to spin correctly, leaving the load wetter than normal."
+        },
+        {
+          "id": "S1",
+          "quote": "Small items may have been caught in pump or between basket and tub, which can slow draining."
+        },
+        {
+          "id": "S6",
+          "quote": "Suds from regular detergent or using too much detergent can slow or stop draining or spinning."
+        },
+        {
+          "id": "S6",
+          "quote": "Lower drain hose if the end is higher than 96\" (2.4 m) above the floor. Remove any clogs from drain hose."
+        },
+        {
+          "id": "S3",
+          "quote": "Check drain hose installation for proper height, check drain hose and filter for obstructions"
+        },
+        {
+          "id": "S2",
+          "quote": "Use this cycle to spin excess water out of a load. This cycle drains the water and spins at a high speed."
+        }
+      ]
+    },
+    "citation_checks": [
+      {
+        "id": "S1",
+        "quote": "Tightly packed loads may not allow the washer to spin correctly, leaving the load wetter than normal.",
+        "verified": true
+      },
+      {
+        "id": "S1",
+        "quote": "Small items may have been caught in pump or between basket and tub, which can slow draining.",
+        "verified": true
+      },
+      {
+        "id": "S6",
+        "quote": "Suds from regular detergent or using too much detergent can slow or stop draining or spinning.",
+        "verified": true
+      },
+      {
+        "id": "S6",
+        "quote": "Lower drain hose if the end is higher than 96\" (2.4 m) above the floor. Remove any clogs from drain hose.",
+        "verified": true
+      },
+      {
+        "id": "S3",
+        "quote": "Check drain hose installation for proper height, check drain hose and filter for obstructions",
+        "verified": true
+      },
+      {
+        "id": "S2",
+        "quote": "Use this cycle to spin excess water out of a load. This cycle drains the water and spins at a high speed.",
+        "verified": true
+      }
+    ],
+    "stats": {
+      "look": {
+        "seconds": 11.7,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      },
+      "answer": {
+        "seconds": 59.7,
+        "models": [
+          "claude-haiku-4-5-20251001",
+          "claude-opus-5[1m]"
+        ]
+      }
+    }
+  }
+}
